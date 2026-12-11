@@ -14,7 +14,7 @@ export default defineConfig({
     display: "standalone",
     orientation: "natural",
     scope: "/",
-    start_url: "https://toolphimaicaidatphimchochay.blogspot.com/p/dat-lich-tool-may-chu-1.html",
+    start_url: "/p/dat-lich-tool-may-chu-1.html",
     prefer_related_applications: false
   },
   pwa: {
